@@ -1,0 +1,3 @@
+Check,Inputs / assumptions,Calculated result,Comparison,Interpretation
+Fuel-cell power,"0.004 kg/s × 120,000,000 J/kg × 0.55","264,000 W (264 kW)",264 kW vs 200 kW; margin 64 kW,Illustrative arithmetic check only
+Hydrogen mission mass,"0.004 kg/s × 14,400 s",57.6 kg,65 kg usable; margin 7.4 kg,Illustrative arithmetic check only
